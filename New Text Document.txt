@@ -1,0 +1,11 @@
+INVOICE: INV-2026-001
+Date: May 16, 2026
+Vendor: Apex Cloud Solutions
+Purchase Order Ref: PO-2026-99
+ 
+Line Items:
+1. Enterprise AI SaaS License | Qty: 10 | Unit Price: $1200.00 | Total: $12,000.00
+2. Cloud Storage Add-on       | Qty: 5  | Unit Price: $250.00  | Total: $750.00
+ 
+Total Due: $12,750.00
+Payment Terms: Net 30
